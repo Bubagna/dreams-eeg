@@ -1,0 +1,45 @@
+{
+ "name": "zero4",
+ "subject": "05",
+ "fmri": "data/fmri_file_sub0001.npy",
+ "eeg": "data/eeg_sub0005.npy",
+ "similarity_limit": 0.869053304195404,
+ "items": [
+  {
+   "id": "007911_Z",
+   "clip": 7911,
+   "cond": "Z",
+   "f": 5211,
+   "e": 5211,
+   "seed": 1351,
+   "eeg_gain": 0.0
+  },
+  {
+   "id": "008050_Z",
+   "clip": 8050,
+   "cond": "Z",
+   "f": 5350,
+   "e": 5350,
+   "seed": 1490,
+   "eeg_gain": 0.0
+  },
+  {
+   "id": "007632_Z",
+   "clip": 7632,
+   "cond": "Z",
+   "f": 4932,
+   "e": 4932,
+   "seed": 1072,
+   "eeg_gain": 0.0
+  },
+  {
+   "id": "007771_Z",
+   "clip": 7771,
+   "cond": "Z",
+   "f": 5071,
+   "e": 5071,
+   "seed": 1211,
+   "eeg_gain": 0.0
+  }
+ ]
+}

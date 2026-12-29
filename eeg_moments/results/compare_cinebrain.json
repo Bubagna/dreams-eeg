@@ -1,0 +1,32 @@
+{
+ "encoder_final": {
+  "all_candidates_rank": 0.5463749454839981,
+  "with_102_candidates": {
+   "rank": 0.5462411182294703,
+   "top1": 0.014578431372549418,
+   "top5": 0.056950980392157374
+  }
+ },
+ "encoder_final_sub02": {
+  "all_candidates_rank": 0.5036724747841859,
+  "with_102_candidates": {
+   "rank": 0.5035755193166377,
+   "top1": 0.01237254901960815,
+   "top5": 0.05387745098039272
+  }
+ },
+ "similarity of 102 candidates, one text each": {
+  "CineBrain test captions": {
+   "mean_cosine": 0.5958779258814415,
+   "nearest_cosine": 0.8356658999754228,
+   "mean_cosine_centred": 0.021786715225752085,
+   "nearest_cosine_centred": 0.5888019382358519
+  },
+  "EEG Moments test descriptions": {
+   "mean_cosine": 0.36243095204938086,
+   "nearest_cosine": 0.5950357753539202,
+   "mean_cosine_centred": 0.0014439327276759186,
+   "nearest_cosine_centred": 0.3503953143160901
+  }
+ }
+}

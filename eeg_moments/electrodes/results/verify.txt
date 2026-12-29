@@ -1,0 +1,26 @@
+Mon Dec 28 02:59:28 AM CET 2026
+subject 1 read
+subject 2 read
+subject 3 read
+subject 4 read
+subject 5 read
+subject 6 read
+largest difference between trial ranks from the matrices and saved trial ranks 0.0025125685049660618
+first averaged  spread 64     rank 0.7158 loss +0.0093 [+0.0057, +0.0128] kept 1.045
+first averaged  spread 32     rank 0.7163 loss +0.0098 [+0.0049, +0.0147] kept 1.047
+first averaged  spread 16     rank 0.6904 loss -0.0161 [-0.0219, -0.0102] kept 0.922
+first averaged  spread 8      rank 0.6948 loss -0.0117 [-0.0178, -0.0057] kept 0.943
+first averaged  posterior 64  rank 0.7284 loss +0.0219 [+0.0181, +0.0258] kept 1.106
+first averaged  posterior 32  rank 0.7292 loss +0.0227 [+0.0176, +0.0278] kept 1.110
+first averaged  posterior 16  rank 0.7284 loss +0.0219 [+0.0166, +0.0275] kept 1.106
+first averaged  posterior 8   rank 0.7093 loss +0.0028 [-0.0031, +0.0089] kept 1.013
+first single    spread 64     rank 0.6167 loss +0.0062 [+0.0043, +0.0082] kept 1.056
+first single    spread 32     rank 0.6174 loss +0.0069 [+0.0042, +0.0096] kept 1.063
+first single    spread 16     rank 0.6026 loss -0.0079 [-0.0110, -0.0047] kept 0.928
+first single    spread 8      rank 0.6080 loss -0.0025 [-0.0059, +0.0009] kept 0.978
+first single    posterior 64  rank 0.6260 loss +0.0155 [+0.0134, +0.0176] kept 1.140
+first single    posterior 32  rank 0.6290 loss +0.0185 [+0.0156, +0.0214] kept 1.167
+first single    posterior 16  rank 0.6299 loss +0.0194 [+0.0163, +0.0226] kept 1.175
+first single    posterior 8   rank 0.6201 loss +0.0096 [+0.0062, +0.0131] kept 1.086
+all equal to summary.json within the tolerances
+Mon Dec 28 02:59:45 AM CET 2026

@@ -1,0 +1,12 @@
+{
+ "silent early raw": {
+  "rank": 0.6673387096774193,
+  "with_sound_mean": 0.7502822580645162,
+  "with_sound_sd": 0.046975607434162396
+ },
+ "silent sustained poly+eyes": {
+  "rank": 0.4657258064516129,
+  "with_sound_mean": 0.4961290322580645,
+  "with_sound_sd": 0.05374009237632575
+ }
+}

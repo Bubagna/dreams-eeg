@@ -1,0 +1,8 @@
+[{"name": "s3_repeat", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750},
+ {"name": "s3_seqloss", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750, "loss_on": "seq"},
+ {"name": "s3_reg", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750, "wd": 0.5, "drop": 0.7, "chan_drop": 0.3, "noise": 0.3},
+ {"name": "s3_low01", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750, "low": 0.1},
+ {"name": "s3_hp2", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750, "low": 2.0},
+ {"name": "s3_pow1", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750, "power": 1.0},
+ {"name": "s3_dim64", "seeds": [2, 3, 4], "depos": false, "dim": 64, "steps": 750},
+ {"name": "s3_slow", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 1500, "lr": 0.0003}]

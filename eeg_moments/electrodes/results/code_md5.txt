@@ -1,0 +1,5 @@
+be24871ba4a503157b5ad4a934dcb0f5  check_elec.py
+1f21487592906272f4d6ba8cc7835aa1  elec.py
+db4beac71a996b808b22882b600a3954  run_elec.py
+521b29e5e4141a2aa1287420587c535a  summarise_elec.py
+a38603e33a698ec8016d443a4073ac95  verify_elec.py

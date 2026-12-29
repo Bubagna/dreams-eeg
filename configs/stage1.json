@@ -1,0 +1,10 @@
+[{"name": "base", "seeds": [0, 1]},
+ {"name": "raw_targets", "seeds": [0, 1], "depos": false},
+ {"name": "whiten0", "seeds": [0, 1], "whiten": 0.0},
+ {"name": "hp2", "seeds": [0, 1], "low": 2.0},
+ {"name": "winnorm", "seeds": [0, 1], "window_norm": true},
+ {"name": "power_nl", "seeds": [0, 1], "nonlin": "power"},
+ {"name": "frameloss", "seeds": [0, 1], "frame_loss": 1.0},
+ {"name": "soft", "seeds": [0, 1], "soft": 0.5},
+ {"name": "small", "seeds": [0, 1], "spatial": 8, "width": 32, "wd": 0.3},
+ {"name": "lowdim", "seeds": [0, 1], "dim": 32}]

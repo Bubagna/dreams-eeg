@@ -1,0 +1,2 @@
+[{"name": "ctrl_shuffled", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750, "pairing": "shuffled"},
+ {"name": "ctrl_shifted", "seeds": [2, 3, 4], "depos": false, "dim": 32, "steps": 750, "pairing": "shifted"}]

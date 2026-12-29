@@ -1,0 +1,10 @@
+[{"name": "seqloss", "seeds": [0, 1], "loss_on": "seq", "steps": 750},
+ {"name": "local60", "seeds": [0, 1], "local_s": 60, "steps": 750},
+ {"name": "local60_seq", "seeds": [0, 1], "local_s": 60, "loss_on": "seq", "steps": 750},
+ {"name": "local20_seq", "seeds": [0, 1], "local_s": 20, "loss_on": "seq", "steps": 750, "mask_s": 4},
+ {"name": "raw_lowdim", "seeds": [0, 1], "depos": false, "dim": 32, "steps": 750},
+ {"name": "raw_dim16_pow0", "seeds": [0, 1], "depos": false, "dim": 16, "power": 0.0, "steps": 750},
+ {"name": "dim512_pow0", "seeds": [0, 1], "dim": 512, "power": 0.0, "steps": 750},
+ {"name": "lp12_heavyreg", "seeds": [0, 1], "high": 12, "wd": 0.5, "drop": 0.7, "chan_drop": 0.3, "noise": 0.5, "steps": 750},
+ {"name": "tau03_big", "seeds": [0, 1], "tau": 0.3, "batch": 1024, "steps": 500, "mask_cos": 0.6},
+ {"name": "post1_wide", "seeds": [0, 1], "post": 1.0, "k1": 51, "k2": 17, "steps": 750}]

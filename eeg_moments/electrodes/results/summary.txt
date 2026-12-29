@@ -1,0 +1,158 @@
+Mon Dec 28 02:58:21 AM CET 2026
+reproduction first [0.6968 0.7231 0.7143 0.7071 0.7188 0.6789] largest difference 4e-05
+reproduction late [0.5586 0.579  0.5832 0.5714 0.6268 0.5386] largest difference 5e-05
+
+===== first | Fz   c 2.76
+averaged  full 127       0.707 [0.699, 0.714] subjects [0.697 0.723 0.714 0.707 0.719 0.679]
+averaged  spread 64      0.716 [0.708, 0.724] loss +0.0093 sim [+0.004, +0.014] t [-0.003, +0.022] visible 0.0067 kept 1.04 [1.03, 1.06] | -90%: [+0.025,+0.035] t [+0.018,+0.042] -75%: [+0.056,+0.066] t [+0.049,+0.073] | ENOUGH | loss by subject [ 0.025  0.018 -0.004  0.013 -0.006  0.009]
+averaged  spread 32      0.716 [0.708, 0.725] loss +0.0098 sim [+0.003, +0.017] t [-0.005, +0.024] visible 0.0090 kept 1.05 [1.02, 1.07] | -90%: [+0.024,+0.037] t [+0.016,+0.044] -75%: [+0.055,+0.068] t [+0.048,+0.075] | ENOUGH | loss by subject [ 0.031  0.018 -0.002  0.007 -0.006  0.01 ]
+averaged  spread 16      0.690 [0.682, 0.699] loss -0.0161 sim [-0.024, -0.008] t [-0.037, +0.004] visible 0.0107 kept 0.92 [0.89, 0.95] | -90%: [-0.003,+0.013] t [-0.015,+0.024] -75%: [+0.028,+0.043] t [+0.016,+0.055] | LOSS, SIZE IN BETWEEN | loss by subject [ 0.014 -0.005 -0.033 -0.021 -0.04  -0.012]
+averaged  spread 8       0.695 [0.686, 0.703] loss -0.0117 sim [-0.020, -0.003] t [-0.038, +0.014] visible 0.0112 kept 0.94 [0.91, 0.97] | -90%: [+0.000,+0.017] t [-0.016,+0.034] -75%: [+0.032,+0.048] t [+0.016,+0.064] | LOSS, SIZE IN BETWEEN | loss by subject [ 0.021 -0.004 -0.024 -0.029 -0.044  0.01 ]
+averaged  posterior 64   0.728 [0.721, 0.737] loss +0.0219 sim [+0.016, +0.027] t [+0.010, +0.034] visible 0.0071 kept 1.11 [1.09, 1.13] | -90%: [+0.037,+0.048] t [+0.031,+0.054] -75%: [+0.068,+0.079] t [+0.062,+0.085] | ENOUGH | loss by subject [0.039 0.029 0.016 0.024 0.006 0.019]
+averaged  posterior 32   0.729 [0.721, 0.737] loss +0.0227 sim [+0.015, +0.030] t [+0.006, +0.039] visible 0.0094 kept 1.11 [1.08, 1.14] | -90%: [+0.036,+0.050] t [+0.027,+0.059] -75%: [+0.067,+0.081] t [+0.059,+0.090] | ENOUGH | loss by subject [0.045 0.033 0.007 0.024 0.002 0.026]
+averaged  posterior 16   0.728 [0.720, 0.737] loss +0.0219 sim [+0.014, +0.030] t [-0.001, +0.045] visible 0.0102 kept 1.11 [1.08, 1.13] | -90%: [+0.035,+0.050] t [+0.020,+0.065] -75%: [+0.066,+0.081] t [+0.052,+0.095] | ENOUGH | loss by subject [ 0.046  0.035  0.005  0.022 -0.013  0.036]
+averaged  posterior 8    0.709 [0.701, 0.718] loss +0.0028 sim [-0.006, +0.011] t [-0.019, +0.025] visible 0.0113 kept 1.01 [0.98, 1.04] | -90%: [+0.015,+0.032] t [+0.002,+0.045] -75%: [+0.046,+0.063] t [+0.034,+0.075] | ENOUGH | loss by subject [ 0.027  0.016 -0.012  0.002 -0.03   0.014]
+single    full 127       0.611 [0.606, 0.615] subjects [0.6   0.618 0.623 0.611 0.621 0.59 ]
+single    spread 64      0.617 [0.612, 0.622] loss +0.0062 sim [+0.003, +0.009] t [-0.002, +0.015] visible 0.0036 kept 1.06 [1.04, 1.08] | -90%: [+0.015,+0.020] t [+0.010,+0.025] -75%: [+0.031,+0.037] t [+0.027,+0.041] | ENOUGH | loss by subject [ 0.014  0.011 -0.004  0.011 -0.004  0.009]
+single    spread 32      0.617 [0.613, 0.622] loss +0.0069 sim [+0.003, +0.011] t [-0.005, +0.019] visible 0.0050 kept 1.06 [1.04, 1.09] | -90%: [+0.014,+0.022] t [+0.007,+0.029] -75%: [+0.031,+0.038] t [+0.025,+0.044] | ENOUGH | loss by subject [ 0.022  0.014 -0.006  0.006 -0.006  0.011]
+single    spread 16      0.603 [0.598, 0.607] loss -0.0079 sim [-0.012, -0.003] t [-0.023, +0.007] visible 0.0059 kept 0.93 [0.90, 0.96] | -90%: [-0.001,+0.008] t [-0.011,+0.017] -75%: [+0.015,+0.024] t [+0.007,+0.032] | LOSS, SIZE IN BETWEEN | loss by subject [ 0.01  -0.002 -0.02  -0.012 -0.027  0.004]
+single    spread 8       0.608 [0.603, 0.613] loss -0.0025 sim [-0.007, +0.002] t [-0.023, +0.018] visible 0.0064 kept 0.98 [0.95, 1.01] | -90%: [+0.004,+0.013] t [-0.010,+0.028] -75%: [+0.020,+0.030] t [+0.008,+0.043] | UNDECIDED | loss by subject [ 0.021  0.004 -0.016 -0.013 -0.027  0.016]
+single    posterior 64   0.626 [0.621, 0.631] loss +0.0155 sim [+0.013, +0.018] t [+0.009, +0.022] visible 0.0039 kept 1.14 [1.12, 1.16] | -90%: [+0.024,+0.030] t [+0.021,+0.032] -75%: [+0.040,+0.046] t [+0.039,+0.048] | ENOUGH | loss by subject [0.023 0.017 0.01  0.019 0.007 0.018]
+single    posterior 32   0.629 [0.624, 0.634] loss +0.0185 sim [+0.014, +0.023] t [+0.006, +0.031] visible 0.0054 kept 1.17 [1.14, 1.20] | -90%: [+0.025,+0.034] t [+0.018,+0.041] -75%: [+0.042,+0.050] t [+0.035,+0.057] | ENOUGH | loss by subject [0.032 0.027 0.002 0.021 0.005 0.024]
+single    posterior 16   0.630 [0.625, 0.635] loss +0.0194 sim [+0.015, +0.024] t [+0.002, +0.037] visible 0.0057 kept 1.18 [1.15, 1.21] | -90%: [+0.026,+0.035] t [+0.014,+0.047] -75%: [+0.043,+0.051] t [+0.032,+0.062] | ENOUGH | loss by subject [ 0.036  0.031  0.002  0.02  -0.004  0.031]
+single    posterior 8    0.620 [0.615, 0.625] loss +0.0096 sim [+0.005, +0.014] t [-0.007, +0.026] visible 0.0064 kept 1.09 [1.05, 1.12] | -90%: [+0.016,+0.025] t [+0.005,+0.036] -75%: [+0.032,+0.042] t [+0.023,+0.051] | ENOUGH | loss by subject [ 0.026  0.021 -0.007  0.01  -0.011  0.019]
+posterior - spread 64 | averaged  +0.0126 sim [+0.007, +0.018] t [+0.009, +0.017] visible 0.0076 subjects [0.013 0.011 0.02  0.011 0.011 0.009]
+posterior - spread 32 | averaged  +0.0129 sim [+0.006, +0.020] t [+0.009, +0.016] visible 0.0088 subjects [0.013 0.014 0.009 0.017 0.008 0.015]
+posterior - spread 16 | averaged  +0.0380 sim [+0.031, +0.045] t [+0.030, +0.046] visible 0.0093 subjects [0.032 0.04  0.038 0.043 0.027 0.048]
+posterior - spread 8 | averaged   +0.0145 sim [+0.008, +0.021] t [+0.004, +0.025] visible 0.0089 subjects [0.006 0.02  0.012 0.031 0.014 0.004]
+posterior - spread 64 | single    +0.0093 sim [+0.006, +0.012] t [+0.006, +0.012] visible 0.0042 subjects [0.009 0.006 0.013 0.007 0.011 0.009]
+posterior - spread 32 | single    +0.0115 sim [+0.008, +0.015] t [+0.009, +0.014] visible 0.0051 subjects [0.01  0.013 0.008 0.015 0.011 0.013]
+posterior - spread 16 | single    +0.0273 sim [+0.023, +0.031] t [+0.023, +0.032] visible 0.0052 subjects [0.027 0.034 0.023 0.032 0.022 0.027]
+posterior - spread 8 | single     +0.0120 sim [+0.008, +0.016] t [+0.004, +0.020] visible 0.0050 subjects [0.005 0.017 0.008 0.023 0.016 0.003]
+
+===== late | Fz   c 2.79
+averaged  full 127       0.576 [0.569, 0.583] subjects [0.559 0.579 0.583 0.571 0.627 0.539]
+averaged  spread 64      0.571 [0.564, 0.578] loss -0.0050 sim [-0.011, +0.001] t [-0.008, -0.002] visible 0.0081 kept 0.93 [0.88, 0.99] | -90%: [-0.003,+0.009] t [-0.001,+0.006] -75%: [+0.008,+0.020] t [+0.006,+0.022] | UNDECIDED | loss by subject [-0.003 -0.002 -0.009 -0.003 -0.006 -0.006]
+averaged  spread 32      0.562 [0.555, 0.569] loss -0.0143 sim [-0.023, -0.006] t [-0.021, -0.008] visible 0.0110 kept 0.81 [0.74, 0.89] | -90%: [-0.015,+0.001] t [-0.013,-0.000] -75%: [-0.003,+0.012] t [-0.004,+0.013] | LOSS, SIZE IN BETWEEN | loss by subject [-0.013 -0.025 -0.009 -0.008 -0.017 -0.012]
+averaged  spread 16      0.543 [0.537, 0.550] loss -0.0331 sim [-0.044, -0.023] t [-0.045, -0.021] visible 0.0138 kept 0.57 [0.49, 0.65] | -90%: [-0.036,-0.015] t [-0.037,-0.014] -75%: [-0.023,-0.005] t [-0.026,-0.002] | RELEVANT LOSS | loss by subject [-0.032 -0.054 -0.033 -0.023 -0.035 -0.022]
+averaged  spread 8       0.548 [0.540, 0.555] loss -0.0287 sim [-0.040, -0.018] t [-0.049, -0.009] visible 0.0143 kept 0.62 [0.54, 0.71] | -90%: [-0.032,-0.011] t [-0.038,-0.004] -75%: [-0.019,+0.000] t [-0.022,+0.003] | LOSS, SIZE IN BETWEEN | loss by subject [-0.022 -0.031 -0.037 -0.031 -0.055  0.003]
+averaged  posterior 64   0.578 [0.571, 0.586] loss +0.0022 sim [-0.004, +0.009] t [-0.006, +0.011] visible 0.0085 kept 1.03 [0.97, 1.09] | -90%: [+0.004,+0.016] t [+0.004,+0.016] -75%: [+0.015,+0.027] t [+0.017,+0.026] | ENOUGH | loss by subject [ 0.008 -0.     0.002  0.01  -0.012  0.006]
+averaged  posterior 32   0.579 [0.572, 0.586] loss +0.0027 sim [-0.006, +0.011] t [-0.008, +0.014] visible 0.0113 kept 1.04 [0.96, 1.12] | -90%: [+0.002,+0.019] t [+0.002,+0.019] -75%: [+0.014,+0.030] t [+0.017,+0.027] | ENOUGH | loss by subject [ 0.011  0.005 -0.007  0.003 -0.012  0.016]
+averaged  posterior 16   0.574 [0.567, 0.581] loss -0.0026 sim [-0.012, +0.007] t [-0.017, +0.011] visible 0.0125 kept 0.97 [0.88, 1.06] | -90%: [-0.004,+0.014] t [-0.007,+0.017] -75%: [+0.008,+0.025] t [+0.007,+0.026] | UNDECIDED | loss by subject [ 0.001  0.009 -0.011 -0.011 -0.019  0.016]
+averaged  posterior 8    0.566 [0.559, 0.573] loss -0.0101 sim [-0.021, +0.001] t [-0.029, +0.009] visible 0.0138 kept 0.87 [0.78, 0.96] | -90%: [-0.013,+0.008] t [-0.019,+0.014] -75%: [-0.001,+0.019] t [-0.004,+0.022] | UNDECIDED | loss by subject [-0.011  0.002 -0.016 -0.009 -0.041  0.013]
+single    full 127       0.542 [0.538, 0.545] subjects [0.53  0.543 0.546 0.539 0.57  0.522]
+single    spread 64      0.537 [0.533, 0.540] loss -0.0048 sim [-0.008, -0.002] t [-0.007, -0.003] visible 0.0035 kept 0.88 [0.84, 0.93] | -90%: [-0.003,+0.002] t [-0.003,+0.002] -75%: [+0.003,+0.008] t [+0.001,+0.010] | LOSS, SIZE IN BETWEEN | loss by subject [-0.002 -0.004 -0.005 -0.005 -0.006 -0.007]
+single    spread 32      0.531 [0.528, 0.534] loss -0.0104 sim [-0.014, -0.007] t [-0.014, -0.007] visible 0.0051 kept 0.75 [0.69, 0.81] | -90%: [-0.010,-0.003] t [-0.009,-0.003] -75%: [-0.004,+0.003] t [-0.004,+0.004] | LOSS, SIZE IN BETWEEN | loss by subject [-0.009 -0.016 -0.01  -0.009 -0.012 -0.007]
+single    spread 16      0.520 [0.517, 0.523] loss -0.0212 sim [-0.026, -0.016] t [-0.028, -0.014] visible 0.0065 kept 0.49 [0.42, 0.55] | -90%: [-0.022,-0.012] t [-0.023,-0.011] -75%: [-0.015,-0.007] t [-0.017,-0.005] | RELEVANT LOSS | loss by subject [-0.021 -0.032 -0.022 -0.014 -0.025 -0.014]
+single    spread 8       0.524 [0.521, 0.527] loss -0.0174 sim [-0.022, -0.012] t [-0.029, -0.006] visible 0.0065 kept 0.58 [0.51, 0.65] | -90%: [-0.018,-0.009] t [-0.023,-0.004] -75%: [-0.011,-0.003] t [-0.014,+0.000] | LOSS, SIZE IN BETWEEN | loss by subject [-0.011 -0.022 -0.023 -0.016 -0.032 -0.001]
+single    posterior 64   0.542 [0.538, 0.545] loss +0.0003 sim [-0.003, +0.003] t [-0.003, +0.003] visible 0.0038 kept 1.01 [0.96, 1.06] | -90%: [+0.002,+0.007] t [+0.003,+0.006] -75%: [+0.008,+0.014] t [+0.009,+0.013] | ENOUGH | loss by subject [ 0.002 -0.001 -0.001  0.003 -0.004  0.003]
+single    posterior 32   0.541 [0.537, 0.544] loss -0.0010 sim [-0.005, +0.003] t [-0.008, +0.006] visible 0.0051 kept 0.98 [0.91, 1.04] | -90%: [-0.001,+0.007] t [-0.002,+0.009] -75%: [+0.006,+0.013] t [+0.005,+0.013] | UNDECIDED | loss by subject [ 0.003  0.002 -0.007 -0.003 -0.008  0.008]
+single    posterior 16   0.537 [0.534, 0.541] loss -0.0042 sim [-0.009, +0.000] t [-0.013, +0.005] visible 0.0056 kept 0.90 [0.83, 0.97] | -90%: [-0.004,+0.004] t [-0.008,+0.008] -75%: [+0.002,+0.010] t [-0.000,+0.013] | UNDECIDED | loss by subject [-0.002  0.002 -0.01  -0.011 -0.013  0.009]
+single    posterior 8    0.532 [0.529, 0.536] loss -0.0092 sim [-0.014, -0.004] t [-0.020, +0.001] visible 0.0062 kept 0.78 [0.71, 0.85] | -90%: [-0.010,-0.001] t [-0.014,+0.004] -75%: [-0.003,+0.005] t [-0.006,+0.009] | LOSS, SIZE IN BETWEEN | loss by subject [-0.01  -0.001 -0.01  -0.012 -0.025  0.004]
+posterior - spread 64 | averaged  +0.0072 sim [-0.001, +0.015] t [-0.001, +0.015] visible 0.0103 subjects [ 0.011  0.002  0.012  0.013 -0.006  0.012]
+posterior - spread 32 | averaged  +0.0170 sim [+0.008, +0.026] t [+0.004, +0.030] visible 0.0122 subjects [0.024 0.031 0.002 0.011 0.005 0.028]
+posterior - spread 16 | averaged  +0.0305 sim [+0.021, +0.040] t [+0.011, +0.050] visible 0.0128 subjects [0.033 0.063 0.022 0.012 0.015 0.038]
+posterior - spread 8 | averaged   +0.0186 sim [+0.009, +0.029] t [+0.009, +0.028] visible 0.0130 subjects [0.011 0.033 0.021 0.022 0.014 0.01 ]
+posterior - spread 64 | single    +0.0052 sim [+0.002, +0.009] t [+0.002, +0.009] visible 0.0047 subjects [0.004 0.003 0.004 0.008 0.002 0.01 ]
+posterior - spread 32 | single    +0.0095 sim [+0.005, +0.014] t [+0.003, +0.016] visible 0.0057 subjects [0.012 0.018 0.002 0.005 0.004 0.016]
+posterior - spread 16 | single    +0.0170 sim [+0.012, +0.022] t [+0.006, +0.028] visible 0.0060 subjects [0.019 0.034 0.012 0.003 0.012 0.023]
+posterior - spread 8 | single     +0.0082 sim [+0.004, +0.013] t [+0.000, +0.016] visible 0.0060 subjects [0.001 0.021 0.012 0.004 0.006 0.005]
+
+===== first | average   c 2.77
+averaged  full 127       0.698 [0.691, 0.705] subjects [0.681 0.71  0.707 0.706 0.713 0.671]
+averaged  spread 64      0.715 [0.707, 0.722] loss +0.0167 sim [+0.011, +0.022] t [+0.001, +0.033] visible 0.0071 kept 1.08 [1.06, 1.10] | -90%: [+0.031,+0.042] t [+0.021,+0.052] -75%: [+0.061,+0.072] t [+0.052,+0.081] | ENOUGH | loss by subject [ 0.038  0.031  0.004  0.015 -0.002  0.014]
+averaged  spread 32      0.719 [0.711, 0.727] loss +0.0207 sim [+0.013, +0.028] t [+0.003, +0.038] visible 0.0096 kept 1.10 [1.08, 1.13] | -90%: [+0.033,+0.048] t [+0.024,+0.057] -75%: [+0.063,+0.077] t [+0.054,+0.086] | ENOUGH | loss by subject [0.047 0.034 0.011 0.013 0.001 0.018]
+averaged  spread 16      0.693 [0.685, 0.701] loss -0.0050 sim [-0.014, +0.004] t [-0.030, +0.020] visible 0.0112 kept 0.97 [0.94, 1.01] | -90%: [+0.006,+0.023] t [-0.009,+0.039] -75%: [+0.036,+0.053] t [+0.022,+0.067] | UNDECIDED | loss by subject [ 0.03   0.013 -0.024 -0.012 -0.034 -0.003]
+averaged  spread 8       0.694 [0.686, 0.703] loss -0.0039 sim [-0.013, +0.005] t [-0.030, +0.023] visible 0.0121 kept 0.98 [0.95, 1.01] | -90%: [+0.007,+0.025] t [-0.009,+0.041] -75%: [+0.037,+0.055] t [+0.023,+0.069] | UNDECIDED | loss by subject [ 0.035  0.003 -0.02  -0.022 -0.031  0.012]
+averaged  posterior 64   0.720 [0.712, 0.728] loss +0.0217 sim [+0.016, +0.028] t [+0.002, +0.041] visible 0.0077 kept 1.11 [1.09, 1.13] | -90%: [+0.036,+0.047] t [+0.023,+0.060] -75%: [+0.065,+0.077] t [+0.053,+0.090] | ENOUGH | loss by subject [ 0.05   0.036  0.012  0.02  -0.001  0.013]
+averaged  posterior 32   0.722 [0.714, 0.730] loss +0.0238 sim [+0.016, +0.032] t [+0.003, +0.045] visible 0.0103 kept 1.12 [1.09, 1.15] | -90%: [+0.036,+0.051] t [+0.024,+0.063] -75%: [+0.066,+0.081] t [+0.055,+0.092] | ENOUGH | loss by subject [ 0.052  0.036  0.01   0.02  -0.004  0.029]
+averaged  posterior 16   0.726 [0.718, 0.734] loss +0.0279 sim [+0.019, +0.036] t [-0.000, +0.056] visible 0.0111 kept 1.14 [1.11, 1.17] | -90%: [+0.039,+0.056] t [+0.021,+0.075] -75%: [+0.069,+0.086] t [+0.052,+0.103] | ENOUGH | loss by subject [ 0.06   0.045  0.013  0.02  -0.014  0.044]
+averaged  posterior 8    0.702 [0.694, 0.711] loss +0.0045 sim [-0.005, +0.014] t [-0.023, +0.032] visible 0.0124 kept 1.02 [0.99, 1.06] | -90%: [+0.015,+0.034] t [-0.002,+0.051] -75%: [+0.045,+0.063] t [+0.029,+0.079] | UNDECIDED | loss by subject [ 0.031  0.023 -0.011  0.004 -0.04   0.02 ]
+single    full 127       0.603 [0.599, 0.607] subjects [0.589 0.607 0.617 0.606 0.616 0.584]
+single    spread 64      0.616 [0.611, 0.620] loss +0.0124 sim [+0.009, +0.015] t [+0.002, +0.023] visible 0.0039 kept 1.12 [1.10, 1.14] | -90%: [+0.020,+0.026] t [+0.013,+0.032] -75%: [+0.035,+0.041] t [+0.029,+0.047] | ENOUGH | loss by subject [ 0.024  0.021  0.001  0.016 -0.     0.012]
+single    spread 32      0.619 [0.614, 0.624] loss +0.0160 sim [+0.012, +0.020] t [+0.002, +0.030] visible 0.0054 kept 1.16 [1.13, 1.19] | -90%: [+0.022,+0.030] t [+0.013,+0.039] -75%: [+0.038,+0.046] t [+0.030,+0.053] | ENOUGH | loss by subject [0.034 0.028 0.001 0.014 0.002 0.017]
+single    spread 16      0.605 [0.600, 0.610] loss +0.0016 sim [-0.003, +0.006] t [-0.016, +0.019] visible 0.0062 kept 1.02 [0.98, 1.05] | -90%: [+0.007,+0.017] t [-0.004,+0.028] -75%: [+0.023,+0.032] t [+0.013,+0.042] | UNDECIDED | loss by subject [ 0.022  0.013 -0.014 -0.003 -0.02   0.011]
+single    spread 8       0.609 [0.604, 0.614] loss +0.0061 sim [+0.001, +0.011] t [-0.015, +0.028] visible 0.0069 kept 1.06 [1.02, 1.10] | -90%: [+0.011,+0.022] t [-0.004,+0.037] -75%: [+0.027,+0.037] t [+0.013,+0.050] | UNDECIDED | loss by subject [ 0.034  0.016 -0.011 -0.004 -0.019  0.021]
+single    posterior 64   0.619 [0.615, 0.624] loss +0.0160 sim [+0.013, +0.019] t [+0.005, +0.027] visible 0.0041 kept 1.15 [1.13, 1.18] | -90%: [+0.023,+0.030] t [+0.016,+0.036] -75%: [+0.038,+0.045] t [+0.033,+0.051] | ENOUGH | loss by subject [0.03  0.023 0.005 0.019 0.003 0.015]
+single    posterior 32   0.622 [0.618, 0.627] loss +0.0193 sim [+0.015, +0.024] t [+0.004, +0.035] visible 0.0058 kept 1.19 [1.15, 1.22] | -90%: [+0.025,+0.034] t [+0.015,+0.044] -75%: [+0.041,+0.050] t [+0.032,+0.058] | ENOUGH | loss by subject [0.036 0.031 0.001 0.021 0.001 0.026]
+single    posterior 16   0.628 [0.623, 0.633] loss +0.0250 sim [+0.020, +0.030] t [+0.005, +0.045] visible 0.0063 kept 1.24 [1.21, 1.28] | -90%: [+0.031,+0.040] t [+0.016,+0.054] -75%: [+0.046,+0.056] t [+0.034,+0.068] | ENOUGH | loss by subject [ 0.045  0.039  0.005  0.025 -0.001  0.037]
+single    posterior 8    0.617 [0.612, 0.622] loss +0.0136 sim [+0.008, +0.019] t [-0.004, +0.032] visible 0.0073 kept 1.13 [1.09, 1.17] | -90%: [+0.018,+0.029] t [+0.007,+0.041] -75%: [+0.034,+0.045] t [+0.024,+0.055] | ENOUGH | loss by subject [ 0.028  0.028 -0.007  0.017 -0.009  0.024]
+posterior - spread 64 | averaged  +0.0050 sim [-0.001, +0.011] t [-0.000, +0.010] visible 0.0085 subjects [ 0.013  0.005  0.008  0.005  0.001 -0.001]
+posterior - spread 32 | averaged  +0.0031 sim [-0.004, +0.010] t [-0.003, +0.009] visible 0.0096 subjects [ 0.005  0.003 -0.001  0.007 -0.005  0.01 ]
+posterior - spread 16 | averaged  +0.0329 sim [+0.025, +0.041] t [+0.023, +0.042] visible 0.0101 subjects [0.03  0.032 0.037 0.032 0.019 0.047]
+posterior - spread 8 | averaged   +0.0083 sim [+0.000, +0.016] t [-0.006, +0.022] visible 0.0107 subjects [-0.005  0.02   0.009  0.026 -0.009  0.009]
+posterior - spread 64 | single    +0.0036 sim [+0.000, +0.007] t [+0.002, +0.005] visible 0.0045 subjects [0.007 0.002 0.004 0.003 0.003 0.003]
+posterior - spread 32 | single    +0.0033 sim [-0.001, +0.007] t [-0.001, +0.007] visible 0.0054 subjects [ 0.002  0.003 -0.     0.007 -0.001  0.009]
+posterior - spread 16 | single    +0.0234 sim [+0.019, +0.028] t [+0.019, +0.028] visible 0.0057 subjects [0.023 0.026 0.019 0.029 0.018 0.025]
+posterior - spread 8 | single     +0.0075 sim [+0.003, +0.012] t [-0.002, +0.017] visible 0.0060 subjects [-0.006  0.012  0.004  0.021  0.01   0.003]
+
+===== late | average   c 2.80
+averaged  full 127       0.570 [0.563, 0.577] subjects [0.552 0.573 0.576 0.566 0.62  0.533]
+averaged  spread 64      0.568 [0.561, 0.575] loss -0.0024 sim [-0.009, +0.004] t [-0.005, +0.000] visible 0.0086 kept 0.97 [0.90, 1.03] | -90%: [-0.002,+0.011] t [-0.000,+0.009] -75%: [+0.009,+0.021] t [+0.006,+0.024] | UNDECIDED | loss by subject [-0.001 -0.006 -0.002  0.    -0.001 -0.005]
+averaged  spread 32      0.561 [0.554, 0.568] loss -0.0093 sim [-0.018, -0.000] t [-0.016, -0.003] visible 0.0115 kept 0.87 [0.79, 0.95] | -90%: [-0.011,+0.006] t [-0.010,+0.005] -75%: [+0.000,+0.016] t [-0.003,+0.019] | LOSS, SIZE IN BETWEEN | loss by subject [-0.01  -0.019 -0.002 -0.007 -0.007 -0.011]
+averaged  spread 16      0.543 [0.536, 0.549] loss -0.0273 sim [-0.038, -0.016] t [-0.038, -0.016] visible 0.0141 kept 0.61 [0.52, 0.70] | -90%: [-0.031,-0.010] t [-0.031,-0.009] -75%: [-0.019,-0.000] t [-0.022,+0.003] | LOSS, SIZE IN BETWEEN | loss by subject [-0.033 -0.044 -0.028 -0.017 -0.024 -0.017]
+averaged  spread 8       0.546 [0.539, 0.553] loss -0.0242 sim [-0.035, -0.013] t [-0.043, -0.006] visible 0.0144 kept 0.65 [0.56, 0.75] | -90%: [-0.028,-0.007] t [-0.033,-0.001] -75%: [-0.017,+0.003] t [-0.019,+0.005] | LOSS, SIZE IN BETWEEN | loss by subject [-0.016 -0.027 -0.031 -0.032 -0.046  0.006]
+averaged  posterior 64   0.570 [0.563, 0.577] loss +0.0004 sim [-0.007, +0.007] t [-0.009, +0.010] visible 0.0090 kept 1.01 [0.94, 1.08] | -90%: [+0.001,+0.014] t [-0.000,+0.015] -75%: [+0.011,+0.024] t [+0.011,+0.024] | UNDECIDED | loss by subject [ 0.006 -0.008  0.003  0.01  -0.013  0.004]
+averaged  posterior 32   0.572 [0.565, 0.580] loss +0.0024 sim [-0.007, +0.011] t [-0.010, +0.015] visible 0.0117 kept 1.03 [0.95, 1.13] | -90%: [+0.001,+0.018] t [-0.000,+0.019] -75%: [+0.012,+0.028] t [+0.014,+0.026] | UNDECIDED | loss by subject [ 0.013 -0.001 -0.008  0.006 -0.013  0.017]
+averaged  posterior 16   0.569 [0.562, 0.576] loss -0.0009 sim [-0.011, +0.009] t [-0.017, +0.015] visible 0.0131 kept 0.99 [0.89, 1.09] | -90%: [-0.004,+0.016] t [-0.008,+0.020] -75%: [+0.007,+0.026] t [+0.006,+0.028] | UNDECIDED | loss by subject [ 0.009  0.009 -0.01  -0.014 -0.019  0.019]
+averaged  posterior 8    0.562 [0.555, 0.570] loss -0.0076 sim [-0.019, +0.004] t [-0.031, +0.016] visible 0.0145 kept 0.89 [0.79, 1.00] | -90%: [-0.011,+0.010] t [-0.021,+0.020] -75%: [-0.000,+0.020] t [-0.007,+0.027] | UNDECIDED | loss by subject [-0.005  0.008 -0.018 -0.005 -0.044  0.02 ]
+single    full 127       0.537 [0.534, 0.540] subjects [0.525 0.537 0.541 0.534 0.566 0.517]
+single    spread 64      0.535 [0.531, 0.538] loss -0.0022 sim [-0.005, +0.001] t [-0.004, -0.000] visible 0.0038 kept 0.94 [0.89, 0.99] | -90%: [-0.001,+0.004] t [-0.001,+0.004] -75%: [+0.004,+0.010] t [+0.002,+0.012] | UNDECIDED | loss by subject [ 0.001 -0.002 -0.001 -0.004 -0.002 -0.005]
+single    spread 32      0.530 [0.527, 0.534] loss -0.0065 sim [-0.011, -0.002] t [-0.008, -0.005] visible 0.0053 kept 0.82 [0.76, 0.90] | -90%: [-0.007,+0.001] t [-0.005,-0.001] -75%: [-0.001,+0.006] t [-0.001,+0.007] | LOSS, SIZE IN BETWEEN | loss by subject [-0.006 -0.009 -0.005 -0.006 -0.007 -0.005]
+single    spread 16      0.520 [0.517, 0.523] loss -0.0166 sim [-0.022, -0.011] t [-0.023, -0.010] visible 0.0066 kept 0.55 [0.47, 0.63] | -90%: [-0.018,-0.008] t [-0.019,-0.007] -75%: [-0.012,-0.003] t [-0.013,-0.002] | RELEVANT LOSS | loss by subject [-0.018 -0.024 -0.018 -0.01  -0.021 -0.008]
+single    spread 8       0.523 [0.520, 0.526] loss -0.0136 sim [-0.019, -0.008] t [-0.023, -0.004] visible 0.0066 kept 0.63 [0.55, 0.72] | -90%: [-0.015,-0.005] t [-0.018,-0.002] -75%: [-0.009,+0.000] t [-0.010,+0.002] | LOSS, SIZE IN BETWEEN | loss by subject [-0.009 -0.017 -0.019 -0.012 -0.026  0.001]
+single    posterior 64   0.538 [0.534, 0.541] loss +0.0008 sim [-0.002, +0.004] t [-0.002, +0.004] visible 0.0040 kept 1.02 [0.96, 1.08] | -90%: [+0.002,+0.007] t [+0.002,+0.007] -75%: [+0.007,+0.013] t [+0.007,+0.013] | ENOUGH | loss by subject [ 0.002 -0.002  0.002  0.004 -0.003  0.002]
+single    posterior 32   0.537 [0.534, 0.541] loss +0.0005 sim [-0.004, +0.005] t [-0.006, +0.007] visible 0.0053 kept 1.01 [0.94, 1.09] | -90%: [+0.000,+0.008] t [-0.001,+0.009] -75%: [+0.006,+0.014] t [+0.006,+0.013] | UNDECIDED | loss by subject [ 0.007  0.    -0.005 -0.001 -0.007  0.009]
+single    posterior 16   0.535 [0.532, 0.539] loss -0.0014 sim [-0.006, +0.003] t [-0.011, +0.008] visible 0.0059 kept 0.96 [0.88, 1.05] | -90%: [-0.002,+0.007] t [-0.006,+0.010] -75%: [+0.004,+0.012] t [+0.001,+0.015] | UNDECIDED | loss by subject [ 0.002  0.005 -0.007 -0.01  -0.01   0.011]
+single    posterior 8    0.532 [0.528, 0.535] loss -0.0050 sim [-0.010, +0.000] t [-0.017, +0.007] visible 0.0066 kept 0.86 [0.77, 0.96] | -90%: [-0.006,+0.004] t [-0.012,+0.009] -75%: [-0.000,+0.009] t [-0.005,+0.013] | UNDECIDED | loss by subject [-0.006  0.007 -0.009 -0.007 -0.023  0.008]
+posterior - spread 64 | averaged  +0.0027 sim [-0.006, +0.011] t [-0.006, +0.012] visible 0.0110 subjects [ 0.007 -0.002  0.005  0.01  -0.012  0.009]
+posterior - spread 32 | averaged  +0.0117 sim [+0.002, +0.021] t [-0.004, +0.027] visible 0.0128 subjects [ 0.023  0.019 -0.006  0.013 -0.007  0.028]
+posterior - spread 16 | averaged  +0.0263 sim [+0.016, +0.036] t [+0.005, +0.048] visible 0.0133 subjects [0.042 0.053 0.019 0.003 0.005 0.036]
+posterior - spread 8 | averaged   +0.0166 sim [+0.006, +0.027] t [+0.004, +0.029] visible 0.0139 subjects [0.011 0.035 0.013 0.026 0.002 0.014]
+posterior - spread 64 | single    +0.0030 sim [-0.001, +0.007] t [-0.001, +0.007] visible 0.0050 subjects [ 0.002 -0.001  0.004  0.008 -0.001  0.007]
+posterior - spread 32 | single    +0.0070 sim [+0.003, +0.011] t [+0.001, +0.013] visible 0.0059 subjects [ 0.013  0.009 -0.     0.005  0.001  0.014]
+posterior - spread 16 | single    +0.0152 sim [+0.010, +0.020] t [+0.005, +0.026] visible 0.0063 subjects [0.02  0.03  0.01  0.001 0.011 0.02 ]
+posterior - spread 8 | single     +0.0085 sim [+0.004, +0.013] t [+0.000, +0.017] visible 0.0064 subjects [0.003 0.024 0.01  0.005 0.002 0.007]
+
+===== random subsets, published reference
+first averaged   64 mean 0.715 range 0.705-0.723 | draws below spread 11, below posterior 20 of 20
+first averaged   32 mean 0.709 range 0.691-0.721 | draws below spread 16, below posterior 20 of 20
+first averaged   16 mean 0.693 range 0.656-0.722 | draws below spread 7, below posterior 20 of 20
+first averaged    8 mean 0.674 range 0.628-0.696 | draws below spread 19, below posterior 20 of 20
+first single     64 mean 0.615 range 0.609-0.622 | draws below spread 14, below posterior 20 of 20
+first single     32 mean 0.613 range 0.600-0.622 | draws below spread 16, below posterior 20 of 20
+first single     16 mean 0.604 range 0.579-0.622 | draws below spread 9, below posterior 20 of 20
+first single      8 mean 0.593 range 0.565-0.607 | draws below spread 20, below posterior 20 of 20
+late  averaged   64 mean 0.571 range 0.561-0.578 | draws below spread 11, below posterior 20 of 20
+late  averaged   32 mean 0.560 range 0.549-0.571 | draws below spread 13, below posterior 20 of 20
+late  averaged   16 mean 0.549 range 0.531-0.564 | draws below spread 3, below posterior 20 of 20
+late  averaged    8 mean 0.540 range 0.529-0.557 | draws below spread 15, below posterior 20 of 20
+late  single     64 mean 0.537 range 0.532-0.541 | draws below spread 10, below posterior 20 of 20
+late  single     32 mean 0.530 range 0.523-0.536 | draws below spread 14, below posterior 20 of 20
+late  single     16 mean 0.524 range 0.515-0.532 | draws below spread 3, below posterior 20 of 20
+late  single      8 mean 0.520 range 0.513-0.528 | draws below spread 17, below posterior 20 of 20
+
+===== broken pairs, mean of the null over subjects; true value for comparison
+first full 127 | Fz      averaged  null 0.5006 by subject [0.501 0.5   0.502 0.501 0.5   0.5  ] highest 0.516 true 0.707 
+first full 127 | Fz      single    null 0.5003 by subject [0.501 0.5   0.501 0.5   0.5   0.5  ] highest 0.507 true 0.611 
+first spread 8 | Fz      averaged  null 0.5003 by subject [0.501 0.5   0.501 0.499 0.5   0.5  ] highest 0.514 true 0.695 
+first spread 8 | Fz      single    null 0.5001 by subject [0.501 0.5   0.5   0.5   0.5   0.5  ] highest 0.508 true 0.608 
+first posterior 8 | Fz   averaged  null 0.5001 by subject [0.5   0.5   0.5   0.499 0.501 0.5  ] highest 0.512 true 0.709 
+first posterior 8 | Fz   single    null 0.5001 by subject [0.5 0.5 0.5 0.5 0.5 0.5] highest 0.508 true 0.620 
+first spread 64 | Fz     averaged  null 0.5007 by subject [0.502 0.5   0.502 0.5   0.499 0.501] highest 0.513 true 0.716 
+first spread 64 | Fz     single    null 0.5003 by subject [0.501 0.5   0.501 0.5   0.5   0.5  ] highest 0.507 true 0.617 
+first posterior 64 | Fz  averaged  null 0.5004 by subject [0.501 0.501 0.502 0.499 0.5   0.499] highest 0.514 true 0.728 
+first posterior 64 | Fz  single    null 0.5002 by subject [0.501 0.501 0.501 0.499 0.5   0.5  ] highest 0.507 true 0.626 
+late  full 127 | Fz      averaged  null 0.5003 by subject [0.5   0.501 0.501 0.501 0.5   0.499] highest 0.512 true 0.576 
+late  full 127 | Fz      single    null 0.5001 by subject [0.5   0.501 0.501 0.5   0.5   0.499] highest 0.506 true 0.542 
+late  spread 8 | Fz      averaged  null 0.5000 by subject [0.501 0.499 0.5   0.5   0.5   0.5  ] highest 0.512 true 0.548 
+late  spread 8 | Fz      single    null 0.4999 by subject [0.5   0.499 0.5   0.5   0.5   0.5  ] highest 0.507 true 0.524 
+late  posterior 8 | Fz   averaged  null 0.5000 by subject [0.5   0.501 0.5   0.5   0.5   0.499] highest 0.514 true 0.566 
+late  posterior 8 | Fz   single    null 0.4999 by subject [0.5 0.5 0.5 0.5 0.5 0.5] highest 0.507 true 0.532 
+late  spread 64 | Fz     averaged  null 0.5000 by subject [0.5   0.501 0.5   0.5   0.5   0.498] highest 0.515 true 0.571 
+late  spread 64 | Fz     single    null 0.5002 by subject [0.5   0.501 0.5   0.5   0.5   0.499] highest 0.506 true 0.537 
+late  posterior 64 | Fz  averaged  null 0.5004 by subject [0.5   0.501 0.501 0.501 0.5   0.499] highest 0.513 true 0.578 
+late  posterior 64 | Fz  single    null 0.5002 by subject [0.5   0.5   0.501 0.501 0.5   0.499] highest 0.507 true 0.542 
+
+median alpha {'full 127 | Fz': {'first | averaged': 10.0, 'first | single': 10.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 64 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 32 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 16 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 8 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'posterior 64 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'posterior 32 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 100.0, 'late | single': 100.0}, 'posterior 16 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 100.0, 'late | single': 100.0}, 'posterior 8 | Fz': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'full 127 | average': {'first | averaged': 10.0, 'first | single': 10.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 64 | average': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 32 | average': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 16 | average': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'spread 8 | average': {'first | averaged': 1.0, 'first | single': 10.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'posterior 64 | average': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'posterior 32 | average': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'posterior 16 | average': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 100.0}, 'posterior 8 | average': {'first | averaged': 1.0, 'first | single': 1.0, 'late | averaged': 10.0, 'late | single': 10.0}}
+Mon Dec 28 02:58:24 AM CET 2026

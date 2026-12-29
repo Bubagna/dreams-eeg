@@ -1,0 +1,44 @@
+{
+ "input of the encoder, 40 ms bins": {
+  "pct": 0.6381507537688442,
+  "sd": 0.01590792869606555,
+  "dim": 128,
+  "power": 0.0,
+  "alpha": 0.01
+ },
+ "input of the encoder, 100 ms bins": {
+  "pct": 0.620427135678392,
+  "sd": 0.01623356703778416,
+  "dim": 128,
+  "power": 0.0,
+  "alpha": 0.01
+ },
+ "input of the encoder, 0.5 s bins, order kept": {
+  "pct": 0.5781859296482411,
+  "sd": 0.01940659277241284,
+  "dim": 128,
+  "power": 0.0,
+  "alpha": 0.1
+ },
+ "input of the encoder, mean over 3 s (what a shared output layer leaves)": {
+  "pct": 0.5626130653266331,
+  "sd": 0.01855902783564342,
+  "dim": 128,
+  "power": 0.5,
+  "alpha": 100
+ },
+ "z-scored input, 40 ms bins": {
+  "pct": 0.6879346733668342,
+  "sd": 0.01706195106034203,
+  "dim": 128,
+  "power": 0.0,
+  "alpha": 0.1
+ },
+ "z-scored input, mean over 3 s": {
+  "pct": 0.5879547738693467,
+  "sd": 0.020297120029399287,
+  "dim": 128,
+  "power": 0.5,
+  "alpha": 100
+ }
+}

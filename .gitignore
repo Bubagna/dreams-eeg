@@ -1,0 +1,50 @@
+.venv/
+scratch/
+logs/
+__pycache__/
+*.npy
+*.out
+
+# Code by other people, see cinesync/README.md
+cinesync/upstream/
+
+# Private draft
+notes/issue_draft_cinebrain.md
+
+# Data, weights, media and papers: download them from their sources
+data/
+runs/
+*.tar
+*.zip
+*.mff
+*.fif
+*.set
+*.fdt
+*.edf
+*.bdf
+*.vhdr
+*.vmrk
+*.eeg
+*.nii
+*.nii.gz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.mp4
+*.pdf
+*.log
+*.ids
+
+# Result arrays above about 1 MB; explore.npz also holds the mean EEG response of one person
+eeg_moments/semantic/results/sub-*/explore.npz
+eeg_moments/semantic/results/sub-*/testset_scores.npz
+
+.DS_Store
+
+# helpers that only work on one laptop
+cinesync/jobs/sp
+cinesync/jobs/submit_retry.sh
+cinesync/jobs/wait_jobs.sh

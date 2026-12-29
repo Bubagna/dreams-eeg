@@ -1,0 +1,32 @@
+{
+ "name": "train3",
+ "subject": "05",
+ "fmri": "data/fmri_file_sub0001.npy",
+ "eeg": "data/eeg_sub0005.npy",
+ "items": [
+  {
+   "id": "000416_A",
+   "clip": 416,
+   "cond": "A",
+   "f": 416,
+   "e": 416,
+   "seed": 1416
+  },
+  {
+   "id": "000872_A",
+   "clip": 872,
+   "cond": "A",
+   "f": 872,
+   "e": 872,
+   "seed": 1872
+  },
+  {
+   "id": "006642_A",
+   "clip": 6642,
+   "cond": "A",
+   "f": 3942,
+   "e": 3942,
+   "seed": 4942
+  }
+ ]
+}

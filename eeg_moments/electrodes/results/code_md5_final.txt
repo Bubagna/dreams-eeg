@@ -1,0 +1,9 @@
+be24871ba4a503157b5ad4a934dcb0f5  check_elec.py
+1f21487592906272f4d6ba8cc7835aa1  elec.py
+80c537f423f817cf248b1cceba6d0a87  figure_elec.py
+db4beac71a996b808b22882b600a3954  run_elec.py
+521b29e5e4141a2aa1287420587c535a  summarise_elec.py
+b7ce4eaa1355c7fdd79256dd05548b55  summarise_twopart.py
+5720528ec90b1d5fd5b15647b50a26bf  twopart.py
+a38603e33a698ec8016d443a4073ac95  verify_elec.py
+196a2a85a2f2c10b53f83500edefc0e8  verify_twopart.py

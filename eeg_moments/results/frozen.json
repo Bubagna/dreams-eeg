@@ -1,0 +1,151 @@
+{
+ "best": {
+  "eeg/semantic": {
+   "input": "eeg",
+   "target": "semantic",
+   "whiten": 0.1,
+   "window": "0-1.0",
+   "step": 2,
+   "pct": 0.7542361809045227,
+   "sd": 0.018697408672956793,
+   "dim": 512,
+   "power": 0.0,
+   "alpha": 1
+  },
+  "eeg/human": {
+   "input": "eeg",
+   "target": "human",
+   "whiten": 0.1,
+   "window": "0-1.0",
+   "step": 2,
+   "pct": 0.7558391959798995,
+   "sd": 0.021126996737866967,
+   "dim": 128,
+   "power": 0.0,
+   "alpha": 1
+  },
+  "eeg/frame": {
+   "input": "eeg",
+   "target": "frame",
+   "whiten": 0.0,
+   "window": "0-1.0",
+   "step": 2,
+   "pct": 0.7084723618090452,
+   "sd": 0.02722374690681973,
+   "dim": 128,
+   "power": 0.5,
+   "alpha": 10
+  },
+  "eeg/mpnet": {
+   "input": "eeg",
+   "target": "mpnet",
+   "whiten": 0.0,
+   "window": "0-1.0",
+   "step": 2,
+   "pct": 0.7502261306532664,
+   "sd": 0.012512058273212532,
+   "dim": 128,
+   "power": 0.0,
+   "alpha": 1
+  },
+  "eeg/motion": {
+   "input": "eeg",
+   "target": "motion",
+   "whiten": 0.1,
+   "window": "0-1.0",
+   "step": 2,
+   "pct": 0.5582713567839196,
+   "sd": 0.013892517604915736,
+   "dim": 128,
+   "power": 0.5,
+   "alpha": 100
+  },
+  "eye/semantic": {
+   "input": "eye",
+   "target": "semantic",
+   "whiten": 0.0,
+   "window": "0-1.0",
+   "step": 4,
+   "pct": 0.6186482412060302,
+   "sd": 0.007226619870077393,
+   "dim": 128,
+   "power": 0.5,
+   "alpha": 0.1
+  },
+  "eye/motion": {
+   "input": "eye",
+   "target": "motion",
+   "whiten": 0.0,
+   "window": "0-3.5",
+   "step": 4,
+   "pct": 0.5124824120603015,
+   "sd": 0.016503750435580947,
+   "dim": 32,
+   "power": 0.5,
+   "alpha": 1
+  }
+ },
+ "encoder_tuned": "z_avg_128",
+ "encoder_tuned_options": {
+  "input": "z",
+  "avg": 6,
+  "dim": 128
+ },
+ "encoder_cv": {
+  "options": {
+   "input": "z",
+   "avg": 6,
+   "dim": 128
+  },
+  "one_seed": 0.5512010050251258,
+  "ensemble": 0.5714120603015076,
+  "folds": [
+   0.5697989949748744,
+   0.557286432160804,
+   0.5856281407035175,
+   0.5543969849246231,
+   0.5899497487437185
+  ],
+  "seconds": 131.534170627594
+ },
+ "encoder_repaired": "z_fine_avg",
+ "encoder_repaired_options": {
+  "input": "z",
+  "head": "fine",
+  "avg": 6
+ },
+ "encoder_repaired_cv": {
+  "options": {
+   "input": "z",
+   "head": "fine",
+   "avg": 6
+  },
+  "one_seed": 0.7352412060301508,
+  "ensemble": 0.7665175879396984,
+  "folds": [
+   0.7613316582914572,
+   0.7423366834170855,
+   0.7577889447236181,
+   0.7727386934673366,
+   0.798391959798995
+  ],
+  "seconds": 133.6607666015625
+ },
+ "code_sha256": {
+  "cinebrain_fine.py": "88a99f72c79f8ff0",
+  "compare_cinebrain.py": "aaac165b3bb7f8df",
+  "cv.py": "868ffcad70815985",
+  "diag_linear.py": "eb660894e53bfb56",
+  "download.py": "f97c4929b977bcd5",
+  "emd.py": "fe1bc5104c7de207",
+  "enc_cv.py": "68a83375d4e62d44",
+  "features.py": "04b85aeb87ea7b95",
+  "figures.py": "c1ac712343593831",
+  "final.py": "153b67c236de481e",
+  "freeze.py": "bc8a7d723bf58f13",
+  "net.py": "9ffe9a7894af1263",
+  "prepare.py": "30b10ee9a41eb66f",
+  "scramble.py": "bce260e145f68be0",
+  "targets.py": "5a7b3b877580eb0b"
+ }
+}

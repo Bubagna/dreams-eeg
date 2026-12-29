@@ -1,0 +1,27 @@
+Mon Dec 28 03:21:48 AM CET 2026
+all equal to summary_twopart.json within the tolerances
+right video among the first 10 of 200 (chance 5 %): two full 127 19.7 %
+right video among the first 10 of 200 (chance 5 %): two spread 64 19.8 %
+right video among the first 10 of 200 (chance 5 %): two spread 32 18.8 %
+right video among the first 10 of 200 (chance 5 %): two spread 16 15.7 %
+right video among the first 10 of 200 (chance 5 %): two spread 8 16.2 %
+right video among the first 10 of 200 (chance 5 %): two posterior 64 19.8 %
+right video among the first 10 of 200 (chance 5 %): full 127 16.4 %
+right video among the first 10 of 200 (chance 5 %): spread 64 17.6 %
+right video among the first 10 of 200 (chance 5 %): spread 32 18.1 %
+right video among the first 10 of 200 (chance 5 %): spread 16 15.7 %
+right video among the first 10 of 200 (chance 5 %): spread 8 16.2 %
+right video among the first 10 of 200 (chance 5 %): posterior 64 18.9 %
+right video among the first 10 of 200 (chance 5 %): posterior 32 19.5 %
+right video among the first 10 of 200 (chance 5 %): posterior 16 19.3 %
+right video among the first 10 of 200 (chance 5 %): posterior 8 17.5 %
+right video among the first 10 of 200 (chance 5 %): full 127 single 9.6 %
+right video among the first 10 of 200 (chance 5 %): spread 64 single 10.0 %
+right video among the first 10 of 200 (chance 5 %): spread 32 single 10.5 %
+right video among the first 10 of 200 (chance 5 %): spread 16 single 9.3 %
+right video among the first 10 of 200 (chance 5 %): spread 8 single 9.8 %
+right video among the first 10 of 200 (chance 5 %): posterior 64 single 10.6 %
+right video among the first 10 of 200 (chance 5 %): posterior 32 single 11.1 %
+right video among the first 10 of 200 (chance 5 %): posterior 16 single 11.1 %
+right video among the first 10 of 200 (chance 5 %): posterior 8 single 10.6 %
+Mon Dec 28 03:22:10 AM CET 2026

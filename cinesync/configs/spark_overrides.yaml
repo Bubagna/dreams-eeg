@@ -1,0 +1,5 @@
+# Merged after the authors' configs: only paths change.
+model:
+  first_stage_config:
+    params:
+      ckpt_path: null  # the VAE weights are inside the released checkpoint
