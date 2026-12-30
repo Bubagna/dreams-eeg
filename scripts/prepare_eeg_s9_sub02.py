@@ -1,3 +1,4 @@
+# WARNING (30 Dec 2026): the clip numbers written here pair EEG and pictures with a wrong clock. Video clip i starts at i * 95 * 1001 / 24000 s of film (3.9623 s per clip) and not at 4 * i s. See docs/01-cinebrain-data-check.md.
 """Released season 9 EEG of subject 2, prepared as in stack_eeg.py and prepare_eeg_s9.py for subject 1, after an audio check.
 
 Usage: prepare_eeg_s9_sub02.py OUT_DIR. Season 9 segments are read straight from the tar. Stops before writing the training

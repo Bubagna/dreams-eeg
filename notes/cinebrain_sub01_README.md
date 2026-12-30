@@ -1,5 +1,9 @@
 # CineBrain subject 1, prepared for EEG-to-video retrieval
 
+> **Warning, 30 December 2026: `clip`, `siglip_row` and `video` in `index_s9.csv` pair the EEG with the wrong pictures for most of each episode.** Video clip i starts at
+> i x 95 x 1001 / 24000 s of film (3.9623 s per clip) and not at 4 x i s, so the pictures are 4 s behind after about 7 minutes and about 10 s behind at the end.
+> The EEG itself is cut correctly with respect to the sound. See [`docs/01-cinebrain-data-check.md`](../docs/01-cinebrain-data-check.md). The text below is the original one.
+
 Season 9 only for the EEG (episodes S09E01-S09E10). Season 7 is left out: its EEG could not be matched to its videos.
 Code: `~/dreams` on this machine (`scripts/prepare_eeg_s9.py`, `scripts/embed_siglip.py`, `scripts/check_outputs.py`).
 
