@@ -1,3 +1,4 @@
+# WARNING (30 Dec 2026): the times of the cuts used here are wrong. Video clip i starts at i * 95 * 1001 / 24000 s of film (3.9623 s per clip) and not at 4 * i s. See docs/01-cinebrain-data-check.md.
 """Second alignment test: average the EEG around film cuts. Training episodes only.
 
 A cut evokes a visual response, so the averaged EEG should stand out at a fixed lag after the true cut time.

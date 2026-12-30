@@ -81,6 +81,10 @@ There is a leak when something about the test data reaches the training, or when
 
 We look for leaks with controls that must give chance: mixed pairs, EEG recorded before the video starts, the EEG of the previous trial, and the position alone.
 
+## The same clock for the brain and for the stimulus
+
+A model learns from pairs: this piece of EEG goes with this picture. If the pairs are wrong, the result is at chance, and it looks exactly like "the EEG does not contain the information". So the times must be checked before the training, and **every kind of stimulus must be checked on its own**. In CineBrain the sound follows the EEG, while each video clip starts 3.96 seconds after the one before and not 4. The difference is less than 0.04 seconds for each clip, but it adds up to about 10 seconds in an episode. We had checked only the sound, and two of our experiments were lost for this reason (see [page 1](01-cinebrain-data-check.md)).
+
 ## Measures fixed in advance, and exploratory measures
 
 When you try twenty analyses and report the best one, the best one is partly luck. For this reason, before most of the experiments we wrote a protocol with the main measure, the controls and the rule for the verdict. The protocols are in [`notes/`](../notes), and later changes are written at their end with the date and the reason. An analysis that was decided after seeing results is called **exploratory** in these pages. It can suggest an idea, but only new data can confirm it.

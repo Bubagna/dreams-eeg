@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH --job-name=cbv2-confirm
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=36G
+#SBATCH --time=02:00:00
+#SBATCH --output=/home/luigi/dreams/runs/cinebrain_v2/%x-%j.out
+set -euo pipefail
+cd ~/dreams/cinebrain_v2
+export OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8
+~/dreams/.venv/bin/python confirm.py

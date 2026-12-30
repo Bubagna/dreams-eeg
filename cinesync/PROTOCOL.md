@@ -95,3 +95,8 @@ number of people almost exactly, 6642 the place only partly. No swapped conditio
 To rerun, download again from Hugging Face: `Fudan-fMRI/CineSync` (`subject-01/1`, `subject-05/1`,
 `mp_rank_00_model_states.pt`, plus `latest`) and `zai-org/CogVideoX-5b` (`vae/diffusion_pytorch_model.safetensors`).
 Results in `~/dreams/cinesync/runs/` were kept.
+
+## 2026-12-30: the pictures of CineBrain advance by 3.9623 s per clip
+
+The pairing written above (clip k with segments 5k to 5k+4, from the dataset card) puts the pictures up to 10 s behind the fMRI and the EEG at the end of an episode
+(`docs/01-cinebrain-data-check.md`). The test of the conditioner with swapped inputs does not depend on this. The scores against the true clip, on videos and on tokens, do.

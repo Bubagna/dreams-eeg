@@ -1,3 +1,4 @@
+# WARNING (30 Dec 2026): the times of the cuts found here are wrong, by up to 10 s at the end of an episode. Video clip i starts at i * 95 * 1001 / 24000 s of film (3.9623 s per clip) and not at 4 * i s. See docs/01-cinebrain-data-check.md.
 """Shot cuts of S09E01-08 from the 8 fps frames, with a contact sheet to check them by eye. No EEG.
 
 A cut is a jump between two frames that is large, larger than the changes around it, and leaves two pictures that do not resemble
