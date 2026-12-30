@@ -110,3 +110,7 @@ averaged over 3 s gives 0.56, with 40 ms bins 0.64.
 - After the tests only `emd.py` was touched (pandas imported inside `load`, so that `combine.py` runs on the Mac); the hashes in `frozen.json` refer to the version used.
 - Clarification: the grid chose the window 0-1.0 s for the ridge, so the main result of the ridge uses the first second only, while the encoders see 0-3.5 s. The rows of the bridge do not differ by one factor each:
   "ridge as on CineBrain" changes window, bins, features, dimensions and alpha together.
+
+## Note, 30 Dec 2026
+The CineBrain values quoted here (0.510, 0.505, 0.517, 0.516 and the check on the training episodes) come from wrong pairs of EEG and picture (`docs/01-cinebrain-data-check.md`).
+The bridge can no longer be used to explain a failure on CineBrain. The results on EEG Moments do not change.

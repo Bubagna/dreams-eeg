@@ -49,3 +49,8 @@ numbers then differ from those of the GPU. This would be stated.
   marker, then exactly the same steps as for subject 1. It becomes the only EEG on which the encoder of subject 2 is trained and tested.
 - Validity rule, delays, frozen configuration, main measure and success rule do not change. The rule "training stops" applies to the raw EEG too.
 - Difference from subject 1, whose EEG was the released one: the first cleaning. It is measured on two training episodes of subject 1.
+
+## Note, 30 Dec 2026
+Both replications used wrong times for the pictures: video clip i starts at i x 95 x 1001 / 24000 s of film and not at 4 x i s, so the pictures are up to 10 s behind the EEG
+at the end of an episode (`docs/01-cinebrain-data-check.md`). The cut times of part 1 and the pairs of part 2 are therefore wrong, and the results are not valid evidence about
+the pictures. The checks with the sound are not touched. The "test between quarters" of part 1 is not immune to this error, because it grows during the episode.
