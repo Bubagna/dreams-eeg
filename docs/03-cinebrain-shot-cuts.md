@@ -6,7 +6,7 @@
 
 A second analysis had found a minuscule effect, and a new person had confirmed it with a rule fixed before (correlation 0.013). With the wrong times, this effect cannot be read as a response to the cuts, and we do not know what produces it.
 
-> **What was wrong.** A cut in clip number `i` was placed about `0.0377 × i` seconds too late. The error is 0.1 seconds after the first 10 seconds or so of the film, 1 second after less than 2 minutes, and about 10 seconds at the end of the episode. The response that we looked for lasts 0.3 seconds. So the times were good enough only for the very first cuts of each episode. This does not mean that the test would succeed with the right times. We have not repeated it. The test with the encoder ([page 2](02-cinebrain-encoder.md)) is being repeated first.
+> **What was wrong.** A cut in clip number `i` was placed about `0.0377 × i` seconds too late. The error is 0.1 seconds after the first 10 seconds or so of the film, 1 second after less than 2 minutes, and about 10 seconds at the end of the episode. The response that we looked for lasts 0.3 seconds. So the times were good enough only for the very first cuts of each episode. This does not mean that the test would succeed with the right times. We are repeating it now, together with the test with the encoder ([page 2](02-cinebrain-encoder.md)), and there is no result yet.
 
 ## The question
 
