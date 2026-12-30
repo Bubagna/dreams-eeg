@@ -1,0 +1,7 @@
+Partire da un modello addestrato su altre persone fa risparmiare tempo di registrazione
+---
+EEG Moments, 6 persone: ognuna a turno è quella nuova, le altre 5 hanno circa 7 ore a testa. Prova su video mai usati in addestramento da nessuno, 200 candidati.
+Con 10 minuti della persona nuova più le altre cinque si ottiene quello che da zero richiede circa 55 minuti.
+---
+I minuti contano solo le prove tenute (5,75 s l'una), senza pause né montaggio della cuffia. Barre e fasce: intervalli al 95% su persone e video; con sole 6 persone sono approssimativi.
+Le altre persone usano la stessa cuffia, lo stesso laboratorio e gli stessi filmati: con uno strumento diverso il guadagno può essere più piccolo. Reti: media di 3 addestramenti.
