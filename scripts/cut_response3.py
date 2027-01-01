@@ -1,3 +1,4 @@
+# WARNING (1 Jan 2027): target() places the cuts that fall after the end of a recording on the last sample, as one false event. This produced most of the small effect of docs/03-cinebrain-shot-cuts.md. The same line is in cut_response2.py. Checked in cinebrain_clock/cuts_edge.py; with the right times no cut falls after the end.
 """Exploratory, last step: in which frequency band does the EEG follow the sound, and does it follow the cuts in that band?
 
 The sound control of cut_response2.py was weak above 1 Hz, while the audio check on 0.3-8 Hz works. Same decoder, data with

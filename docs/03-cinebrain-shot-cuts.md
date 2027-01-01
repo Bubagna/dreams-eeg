@@ -1,12 +1,14 @@
 # 3. Does the EEG answer to the cuts of the film?
 
-*22 and 23 December 2026, subjects 1, 2 and 6; corrected on 30 December 2026*
+*22 and 23 December 2026, subjects 1, 2 and 6; corrected on 30 December 2026 and 1 January 2027*
 
 **In short. This test is not valid, because of a mistake of ours: the times of the cuts were wrong.** We looked for a response of the visual areas that repeats at every cut of the film, and we did not find it. But we had taken the times of the cuts from the video clips, and the clips follow a different clock from the EEG ([page 1](01-cinebrain-data-check.md)). We had checked the times only with the sound. **The numbers below stay here as a record. They are not evidence that the response is missing.**
 
-A second analysis had found a minuscule effect, and a new person had confirmed it with a rule fixed before (correlation 0.013). With the wrong times, this effect cannot be read as a response to the cuts, and we do not know what produces it.
+**We have repeated the test with the right times ([page 11](11-cinebrain-right-clock.md)), and the EEG does follow the cuts**: p 0.0001 for the response that repeats, in two people of three.
 
-> **What was wrong.** A cut in clip number `i` was placed about `0.0377 × i` seconds too late. The error is 0.1 seconds after the first 10 seconds or so of the film, 1 second after less than 2 minutes, and about 10 seconds at the end of the episode. The response that we looked for lasts 0.3 seconds. So the times were good enough only for the very first cuts of each episode. This does not mean that the test would succeed with the right times. We are repeating it now, together with the test with the encoder ([page 2](02-cinebrain-encoder.md)), and there is no result yet.
+A second analysis on this page had found a minuscule effect, and a new person had confirmed it with a rule fixed before (correlation 0.013). **It came mostly from an error in our code**, explained in the last section.
+
+> **What was wrong.** A cut in clip number `i` was placed about `0.0377 × i` seconds too late. The error is 0.1 seconds after the first 10 seconds or so of the film, 1 second after less than 2 minutes, and about 10 seconds at the end of the episode. The response that we looked for lasts 0.3 seconds. So the times were good enough only for the very first cuts of each episode. The test with the right times is on [page 11](11-cinebrain-right-clock.md).
 
 ## The question
 
@@ -35,7 +37,7 @@ The raw EEG of episodes 1 to 8 of Season 9 for subjects 1, 2 and 6, cleaned by u
 
 A correlation of 0.013 means that the times that we used explain about 0.02 % of the variation of the model's output.
 
-**What the second result means now.** By the rule that we had fixed it was confirmed, and it is still true that a very small correlation appeared in subjects 1 and 2 and again in subject 6. But the rule was about "the cuts", and the times were not the times of the cuts, except in the first moments of each episode. A brain response to a cut, or an eye movement after a cut, would have to follow the real cut. So neither is a good explanation of the number. We do not know what it is, and we do not count it as a result.
+**What the second result means now.** By the rule that we had fixed it was confirmed, and it is still true that a very small correlation appeared in subjects 1 and 2 and again in subject 6. But the rule was about "the cuts", and the times were not the times of the cuts, except in the first moments of each episode. A brain response to a cut, or an eye movement after a cut, would have to follow the real cut. So neither is a good explanation of the number. Later we found that most of it came from an error in our code (see the last section). We do not count it as a result.
 
 ## Controls
 
@@ -51,6 +53,8 @@ A correlation of 0.013 means that the times that we used explain about 0.02 % of
 ## Mistakes and corrections
 
 **The times of the cuts were wrong**, as explained at the beginning of this page. We found it on 30 December 2026. In the first version of this page we presented the main result as a valid negative and the second one as a confirmed small effect that eye movements could explain.
+
+**The small effect was mostly an error in our code.** We found it on 31 December 2026. With the wrong times, 11 cuts fell after the end of the recordings. The code did not drop them: it placed them all on the last sample, as one large false event. Without them the correlation for the three people goes from 0.0127 to 0.0055 (p 0.02), and in subject 6 alone the p goes from 0.0019 to 0.057. So the confirmation in subject 6 does not hold. The code in `scripts/` is the one that gave the old numbers, and it has a warning now.
 
 In the results of the first analysis there is one entry about the sound on the front electrodes that is not a number, because of an error in the computation. It is not valid, and we do not use it.
 

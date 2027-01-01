@@ -1,10 +1,10 @@
 # 2. Finding the clip from the EEG alone, on CineBrain
 
-*22 and 23 December 2026, subjects 1 and 2; corrected on 30 December 2026*
+*22 and 23 December 2026, subjects 1 and 2; corrected on 30 December 2026 and 1 January 2027*
 
 **In short. This test is not valid, because of a mistake of ours.** The result was negative: from the EEG alone, the right clip was not found better than by chance. But the EEG and the pictures were paired wrongly for most of every episode, so the model was asked to learn something that was mostly not there. We had checked the times only with the sound, and the pictures follow a different clock ([page 1](01-cinebrain-data-check.md)). **The numbers below stay here as a record, and they must not be used as evidence that the clip cannot be found from the EEG.**
 
-This does not mean that the test would succeed with the right pairs. We are repeating it now with the corrected times, and there is no result yet.
+**We have repeated the test with the right pairs ([page 11](11-cinebrain-right-clock.md)). The outcome is undecided:** the mean rank is 0.513, and chance is 0.5. This is too close to chance to call it a result, and too small to be useful even if it is real.
 
 > **What was wrong.** We paired the clip number `i` with the EEG that starts `4 × i` seconds after the beginning of the film. The clip really starts after `3.9623 × i` seconds. So the picture was 4 seconds behind the EEG after about 7 minutes, and about 10 seconds behind at the end. For about 11 of the 18 minutes of an episode, the clip and its 4 seconds of EEG had no moment in common. The error was the same in the training and in the test, and the same for the encoder and for the linear model.
 
