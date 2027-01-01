@@ -117,7 +117,7 @@ So the EEG that we could verify with the sound for training was 2.4 hours for ea
 
 ## What this does not show
 
-- It does not show that a model can find the clip from the EEG when the pairs are right. That experiment is being repeated now.
+- It does not show that a model can find the clip from the EEG when the pairs are right. We tested this later, on [page 11](11-cinebrain-right-clock.md), and it is undecided. The same page confirms the clock of the pictures with the EEG, because the response to the cuts appears only at 95 frames per clip.
 - It does not say why the EEG of Season 7 is late.
 - In the corrected files we checked only subject 1. We did not check the corrected fMRI, nor the EEG of the other people.
 - It does not say how the clock of the pictures affected other people's results. We do not know how the authors paired clips and brain signals when they trained their models.

@@ -2,7 +2,7 @@
 
 DREAMS (Decoding Representations of Experience Across Mental States) is a student project at EPFL. Its long-term question is whether the visual content of a dream can be read from EEG, which records small voltages on the scalp. **We are far from that.** This repository contains the first steps, made with public recordings of people who are awake: they watch videos, and in one case they imagine them.
 
-> **Correction, 30 December 2026.** The two negative results that we had published on the CineBrain dataset (experiments 2 and 3) are not valid. We had paired the EEG with the wrong pictures for most of every episode. It was our mistake: we had checked the times only with the sound, and in this dataset the pictures follow a slightly different clock. The [first page](docs/01-cinebrain-data-check.md) explains the error and how to correct it. This does not mean that the experiments would succeed with the right times. We are repeating the main one now.
+> **Correction, 30 December 2026.** The two negative results that we had published on the CineBrain dataset (experiments 2 and 3) are not valid. We had paired the EEG with the wrong pictures for most of every episode. It was our mistake: we had checked the times only with the sound, and in this dataset the pictures follow a slightly different clock. The [first page](docs/01-cinebrain-data-check.md) explains the error and how to correct it. On 1 January 2027 we finished repeating both with the right times ([page 11](docs/11-cinebrain-right-clock.md)): the cuts of the film can be read in the EEG, and recognising the clip is still undecided, with a score very close to chance.
 
 Every experiment has a page that explains it from the beginning, including what failed. If you do not know EEG or statistics, start with [the concepts](docs/concepts.md).
 
@@ -17,8 +17,8 @@ In all the experiments we do the same kind of test. The model receives a piece o
 | # | Experiment | Question | Answer | Main number (chance) | Main limit |
 |---|---|---|---|---|---|
 | 1 | [Check of the CineBrain files](docs/01-cinebrain-data-check.md) | Do the EEG and the videos match in time? | Not as they are: **the pictures fall behind the EEG**, by about 10 s at the end of an episode, and in most of Season 7 the EEG seems to be late. The pictures can be corrected, and so can the EEG of five of those ten episodes | About 3.9 of 5.4 training hours usable | The EEG was tested against the sound, and for the pictures the match is deduced. Corrected files checked in one person |
-| 2 | [EEG encoder on CineBrain](docs/02-cinebrain-encoder.md) | Can we find the clip of a TV series from the EEG? | **Not known: our pairs of EEG and picture were wrong** | 0.507 (0.5), two people, not valid as evidence | Our mistake; the test is being repeated with the right times |
-| 3 | [Cuts of the film](docs/03-cinebrain-shot-cuts.md) | Does the EEG answer to the cuts? | **Not known: our times of the cuts were wrong** | p 0.61; correlation 0.013 (0), not valid as evidence | The same mistake; not repeated yet |
+| 2 | [EEG encoder on CineBrain](docs/02-cinebrain-encoder.md) | Can we find the clip of a TV series from the EEG? | **Not known: our pairs of EEG and picture were wrong** | 0.507 (0.5), two people, not valid as evidence | Our mistake; repeated with the right times in experiment 11 |
+| 3 | [Cuts of the film](docs/03-cinebrain-shot-cuts.md) | Does the EEG answer to the cuts? | **Not known: our times of the cuts were wrong** | p 0.61; correlation 0.013 (0), not valid as evidence | The same mistake, and an error in our code; repeated in experiment 11 |
 | 4 | [CineSync](docs/04-cinesync-does-it-use-the-eeg.md) | Does the released model with fMRI and EEG use the EEG? | Practically not, in the released files | Output changes by 0.0004 % without the right EEG, by 30 % without the right fMRI | **The positive control on the videos failed**; nothing can be said about the EEG-only version |
 | 5 | [EEG Moments](docs/05-eeg-moments-recognising-the-video.md) | Can we recognise short separate videos never seen before? | **Yes** | 0.864 (0.5), two people, 24 viewings | 0.66 with one viewing; it may use simple features |
 | 6 | [Meaning or simple features](docs/06-meaning-or-simple-features.md) | Is it motion? Is anything left after the first second? | Motion: **almost not tested**. Afterwards: **main measures negative** | 0.508 and 0.482 (0.5) | The videos are needed to measure simple features |
@@ -26,6 +26,7 @@ In all the experiments we do the same kind of test. The model receives a piece o
 | 8 | [Number of electrodes](docs/08-number-of-electrodes.md) | How many electrodes are needed? | 16 at the back of the head are close to 127 | 0.728 against 0.734 (0.5), six people | The data were cleaned with all the electrodes; the comparison is exploratory |
 | 9 | [PAIR, from watching to imagining](docs/09-pair-viewing-to-imagery.md) | Does a model trained on watching work on imagining? | **A passage is seen, but it cannot be told apart from a trace of the video** | 0.509 (0.5), 20 people | Just above chance |
 | 10 | [A model that starts from other people](docs/10-model-trained-on-other-people.md) | Does a model trained on other people save recording time for a new person? | **Yes**, mostly in the first hour | 10 minutes are worth about 55 from zero; 0.690 against 0.576 (0.5), six people | Same cap, laboratory and films for everybody, so this is closer to a maximum |
+| 11 | [CineBrain with the right clock](docs/11-cinebrain-right-clock.md) | With the right times, can we find the clip, and does the EEG answer to the cuts? | Clip: **undecided**, and in any case very small. Cuts: **yes** | Clip 0.513 (0.5), p 0.087 after the correction; cuts p 0.0001. Three people, training episodes only | The response to the cuts may come from the eyes; our first test of chance was too generous and we corrected it after seeing the result |
 
 ![Main results on EEG Moments](docs/figures/eeg_moments_result.png)
 
@@ -33,24 +34,24 @@ In all the experiments we do the same kind of test. The model receives a piece o
 
 ## What we have learned
 
-- **With short videos that start suddenly and are repeated, a simple linear model works well.** It is as good as our network. We do not know yet what happens with a continuous film, because our test on it was not valid.
+- **With short videos that start suddenly and are repeated, a simple linear model works well.** It is as good as our network. With a continuous film, recorded inside an MRI scanner, the same two models are at chance or very close to it. Many things differ between the two datasets, so we cannot say which one is the reason.
 - **What we decode is mostly the response to the appearance of the video.** After the first second a small slow signal is left. This is a problem for dreams, where nothing appears on a screen.
-- **The times must be checked for each kind of stimulus.** In the first dataset we checked the sound and took the pictures for granted. The sound was right and the pictures were not, and two experiments were lost for this reason.
+- **The times must be checked for each kind of stimulus.** In the first dataset we checked the sound and took the pictures for granted. The sound was right and the pictures were not, and we had to repeat two experiments for this reason.
 - **Other people help.** A model that starts from other people needs much less recording time from a new one, at least with the same device and the same films.
 - **Simple tricks can look like decoding.** In a TV episode, knowing only the position in the episode and no EEG gives a mean rank of 0.576.
-- **A test needs its own test.** In the experiment on imagination, a control seemed to exclude a passive trace of the video. An artificial example showed that the control could not see such a trace.
+- **A test needs its own test.** In the experiment on imagination, a control seemed to exclude a passive trace of the video. An artificial example showed that the control could not see such a trace. In the last experiment on CineBrain, a run without any signal showed that our test of chance was too generous.
 
 ## What is still open
 
 - Does the model use the meaning of the video, or its brightness, colours, motion and sound?
 - Is the slow signal after the first second a signal of its own, or the end of the first response?
 - Can imagination be separated from a trace of the video just seen? This needs a new experiment, for example with two clips and a signal that tells which one to imagine.
-- Can the clip be found from the EEG on CineBrain, when the pictures are paired correctly? We are repeating this test now.
+- Is the score of 0.513 on CineBrain a real effect? More people or more hours would be needed to know, and it would be too small to be useful.
 - Why is the EEG of most episodes of Season 7 late in CineBrain?
 - How much do other people help when the device, the laboratory and the films are different?
 - Nothing here has been tested on sleep.
 
-Two pieces of work are in progress. They are not in this repository yet, and they will be added when they are finished: the first repeats the test of experiment 2 with the right times, and the second simulates how much EEG is needed to see watching carry over to imagining.
+Other tests are in progress. They are not in this repository yet.
 
 ## How we work
 
@@ -66,12 +67,13 @@ Most of the code was written with the help of Claude, an AI model by Anthropic.
 | [`notes/`](notes) | Protocols, with their changes |
 | [`scripts/`](scripts), [`jobs/`](jobs), [`configs/`](configs) | Experiments 1, 2 and 3 on CineBrain: programs, job files for the server, settings |
 | [`cinebrain_v2/`](cinebrain_v2) | Experiment 1, check of the corrected files and of the clock of the pictures |
+| [`cinebrain_clock/`](cinebrain_clock) | Experiment 11, CineBrain with the right clock |
 | [`cinesync/`](cinesync) | Experiment 4 |
 | [`eeg_moments/`](eeg_moments) | Experiment 5, and in its subfolders [`semantic/`](eeg_moments/semantic) (6), [`slow_replication/`](eeg_moments/slow_replication) (7) and [`electrodes/`](eeg_moments/electrodes) (8) |
 | [`pair/`](pair) | Experiment 9 |
 | [`cross_person/`](cross_person) | Experiment 10 |
 
-The small result files of experiments 5 to 10, and of the check of the corrected CineBrain files, are in the `results/` folder of each one. **The other results of experiments 1 to 4 are only on our server**, so for now those numbers cannot be checked from this repository.
+The small result files of experiments 5 to 11, and of the check of the corrected CineBrain files, are in the `results/` folder of each one. **The other results of experiments 1 to 4 are only on our server**, so for now those numbers cannot be checked from this repository.
 
 ## How to run it again
 
